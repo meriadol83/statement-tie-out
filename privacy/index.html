@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Statement Tie-Out</title>
+<meta name="description" content="Statement Tie-Out converts bank statement PDFs to Excel, CSV, and QBO locally in Microsoft Edge. It collects nothing; files are never uploaded.">
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.6;
+         max-width: 44rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  h1 { font-size: 1.6rem; line-height: 1.25; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  code { font-size: 0.92em; }
+  .updated { opacity: 0.75; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid; opacity: 0.85; font-size: 0.95rem; }
+</style>
+</head>
+<body>
+<h1>Privacy Policy — Statement Tie-Out</h1>
+<p class="updated">Last updated: December 31, 2026</p>
+
+<p>Statement Tie-Out is a Microsoft Edge extension that converts bank
+statement PDFs to Excel (.xlsx), CSV, and QuickBooks QBO files.</p>
+
+<h2>What we collect</h2>
+<p>Nothing. The extension does not collect, transmit, sell, or share
+statement contents or personal data. Your PDF is processed entirely
+on your own computer, inside your browser. It is never uploaded to
+any server, and there is no account to create.</p>
+
+<h2>What is stored on your device</h2>
+<p>The extension stores the following locally in your browser
+(<code>chrome.storage.local</code>), and nowhere else:</p>
+<ul>
+  <li>The number of free conversions used in the current month
+      (free plan: 3 per month).</li>
+  <li>If you activate the optional Pro license: your license key,
+      its activation ID, and the date it was last validated.</li>
+</ul>
+<p>Removing the extension deletes this data.</p>
+
+<h2>Network connections</h2>
+<p>The only network connection the extension makes is license validation
+for the optional Pro plan. When you activate a license key, and once
+a day afterwards, the extension sends the license key and activation
+ID to Polar (<code>api.polar.sh</code>), our payment provider, to confirm the
+license is valid. No statement data, file names, or transaction
+contents are ever sent.</p>
+<p>If you buy Pro, checkout and payment are handled by Polar under
+Polar's own privacy policy. We do not receive or store your card
+details.</p>
+
+<h2>Permissions</h2>
+<ul>
+  <li><code>storage</code> — stores the monthly free-conversion count and license
+      state described above, on your device.</li>
+  <li><code>alarms</code> — schedules the once-daily license revalidation.</li>
+  <li>Host permission for <code>api.polar.sh</code> — used only for the license
+      validation described above.</li>
+</ul>
+
+<h2>Remote code</h2>
+<p>None. All code, including the PDF parser, is packaged inside the
+extension. Nothing is downloaded or executed from a server.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: see our <a href="../support/">support page</a>.</p>
+
+<footer>
+  <p>Statement Tie-Out — free plan: 3 conversions per month.
+     Pro: one-time $29, activate on up to 3 devices, no subscription.
+     <a href="../support/">Support</a></p>
+</footer>
+</body>
+</html>
